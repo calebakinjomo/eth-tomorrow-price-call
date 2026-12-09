@@ -9,7 +9,9 @@ The call was authored at build time from live ETH market data fetched
   AI labs clarified there is no immediate public threat; US spot ETH ETFs
   on a 10th straight week of outflows.
 Deterministic: stdlib only, no network at runtime, byte-identical output
-on every run.
+on every run. The $1,400 invalidation sits just below the $1,407.44 24h
+low and the $1,414.40 Friday close, so a break there voids the
+relief-rally thesis rather than mere intraday noise.
 """
 
 import os
